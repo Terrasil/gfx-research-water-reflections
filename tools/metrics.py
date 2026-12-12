@@ -7,12 +7,22 @@ def masks(pos, normal, ref_diag):
 def summarize(signal, diag, reference, region, refdiag):
     valid = region["valid"]
     predicted = diag[...,0]>0
-    correct = predicted & (diag[...,0]==refdiag[...,0]) & (np.abs(diag[...,1]-refdiag[...,1])<=refdiag[...,3])
+    same_id = predicted & (diag[...,0] == refdiag[...,0])
+    distance_error = np.abs(diag[...,1]-refdiag[...,1])
+    correct = same_id & (distance_error <= refdiag[...,3])
     good = correct & region["visible"]
     mse = ((signal-reference)**2).mean(axis=-1)
     def ratio(a,b):
         return float(a/b) if b else None
-    result = dict(rgb_rmse=float(np.sqrt(mse[valid].mean())), visible_recall=ratio(good.sum(),region["visible"].sum()),
+    visible = region["visible"]
+    same_visible = same_id & visible
+    result = dict(visible_id_recall=ratio(same_visible.sum(),visible.sum()),
+                  visible_no_hit=ratio((visible & ~predicted).sum(),visible.sum()),
+                  visible_wrong_id=ratio((visible & predicted & ~same_id).sum(),visible.sum()),
+                  visible_distance_reject=ratio((same_visible & ~correct).sum(),visible.sum()),
+                  same_object_distance_mae=float(distance_error[same_visible].mean()) if same_visible.any() else None,
+                  same_object_distance_p95=float(np.quantile(distance_error[same_visible].astype(np.float64),.95)) if same_visible.any() else None,
+                  rgb_rmse=float(np.sqrt(mse[valid].mean())), visible_recall=ratio(good.sum(),region["visible"].sum()),
                   precision=ratio((correct & valid).sum(),(predicted & valid).sum()),
                   sky_false_positive=ratio((predicted & region["sky"]).sum(),region["sky"].sum()),
                   wrong_hits_per_receiver=ratio((predicted & ~correct & valid).sum(),valid.sum()),

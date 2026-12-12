@@ -64,31 +64,50 @@ bool solve(vec3 o,vec3 d,out Sample answer) {
         }
         return false;
     }
+    bool resume = uMethod == 6;
+    bool dda = uMethod == 7;
+    vec2 span=(filmUV(o+hi*d)-filmUV(o+lo*d))*vec2(uSize);
+    float majorPixels=max(max(abs(span.x),abs(span.y)),1.0);
+    int steps=dda ? min(uBudget,int(ceil(majorPixels))) : uBudget;
+    int refinementLeft=4;
     Sample a=probe(o,d,lo);
     if(accepted(a)) { answer=a; return true; }
-    for(int j=1;j<=uBudget;++j) {
-        float f=float(j)/float(uBudget);
+    for(int j=1;j<=steps;++j) {
+        float f=dda ? min(float(j)/majorPixels,1.0) : float(j)/float(uBudget);
         float t=uMethod==0?mix(lo,hi,f):projectiveT(f,lo,hi,za,zb);
         Sample b=probe(o,d,t);
         if(accepted(b)) { answer=b; return true; }
         if(a.f<0.0 && b.f>=0.0) {
             // First sign change is a depth-buffer bracket. A jump can mimic a root.
-            for(int k=0;k<4;++k) {
+            Sample coarse=b;
+            for(int k=0;k<4 && refinementLeft>0;++k) {
+                --refinementLeft;
                 float next=.5*(a.t+b.t), proposal=next; bool use=false;
                 if(uMethod==2 && a.surface.w>0 && b.surface.w>0)
                     { proposal=(a.t*b.f-b.t*a.f)/(b.f-a.f); use=true; }
-                if(uMethod==3) {
+                if(uMethod==3 || uMethod==5 || resume) {
                     Sample support=b;
                     if(a.surface.w>0 && abs(a.f)<abs(b.f)) support=a;
                     use=tangentStep(support,o,d,proposal);
                 }
+                // Matched-probe comparator: no extra G-buffer read. The method
+                // tries secant only when the plane proposal is not bracket-safe.
+                if((uMethod==5 || (resume && a.surface.w>0.0)) &&
+                   (!use || !(proposal>a.t+1e-5 && proposal<b.t-1e-5))) {
+                    float denom=b.f-a.f;
+                    if(abs(denom)>1e-7) {
+                        proposal=(a.t*b.f-b.t*a.f)/denom;
+                        use=true;
+                    }
+                }
                 if(use && proposal>a.t+1e-5 && proposal<b.t-1e-5) next=proposal;
-                else if(uMethod==2 || uMethod==3) ++midpoints;
+                else if(uMethod==2 || uMethod==3 || uMethod==5 || resume) ++midpoints;
                 Sample s=probe(o,d,next);
                 if(accepted(s)) { answer=s; return true; }
                 if(s.f<0) a=s; else b=s;
             }
-            return false;
+            if(!resume && !dda) return false;
+            b=coarse;
         }
         a=b;
     }

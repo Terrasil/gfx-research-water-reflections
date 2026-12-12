@@ -30,7 +30,7 @@ def finish(steps):
 
 
 class Renderer:
-    def __init__(self, backend, device, context=None):
+    def __init__(self, backend, device, context=None, *, gallery=False):
         self.live = context is not None
         if self.live:
             self.ctx = context
@@ -54,7 +54,10 @@ class Renderer:
         for key, file, diag in (("scene","scene.frag",False), ("quality","effect.frag",True),
                                 ("timed","effect.frag",False), ("ref","reference.frag",False),
                                 ("display","display.frag",False)):
-            p = self.ctx.program(vertex_shader=shader("fullscreen.vert"), fragment_shader=shader(file, diag))
+            frag = shader(file, diag)
+            if gallery:
+                frag = frag.replace("\n", "\n#define FIGURE_SCENES 1\n", 1)
+            p = self.ctx.program(vertex_shader=shader("fullscreen.vert"), fragment_shader=frag)
             self.programs[key] = p
             self.vaos[key] = self.ctx.vertex_array(p, [])
             for unit, name in enumerate(("uPosition","uNormal","uSignal","uDetails")):

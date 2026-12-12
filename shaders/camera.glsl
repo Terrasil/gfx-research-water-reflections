@@ -34,10 +34,19 @@ bool screenPixel(vec3 p, out ivec2 xy) {
 bool inside(ivec2 xy) {
     return all(greaterThanEqual(xy, ivec2(0))) && all(lessThan(xy, uSize));
 }
+#ifdef FIGURE_SCENES
+#include "harbour_light.glsl"
+#endif
 vec3 sky(vec3 d) {
+#ifdef FIGURE_SCENES
+    if(uScene>=5)return baySky(d);
+#endif
     return mix(vec3(0.66,0.78,0.85), vec3(0.17,0.34,0.52), smoothstep(-0.05,0.85,d.y));
 }
 vec3 material(int id, vec3 p, vec3 n) {
+#ifdef FIGURE_SCENES
+    if(uScene>=5)return bayPaint(id,p,n);
+#endif
     const vec3 colors[7] = vec3[7](vec3(.41,.48,.43), vec3(.61,.22,.11), vec3(.19,.35,.41),
         vec3(.69,.50,.26), vec3(.23,.38,.30), vec3(.48,.42,.34), vec3(.63,.66,.55));
     vec3 base = colors[(id-1)%7];

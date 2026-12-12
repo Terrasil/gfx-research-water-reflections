@@ -1,4 +1,10 @@
+#ifdef FIGURE_SCENES
+#include "harbour.glsl"
+#endif
 Hit trace(vec3 o,vec3 d,float limit) {
+#ifdef FIGURE_SCENES
+    if(uScene>=5)return harbour(o,d,limit);
+#endif
     Hit hit=miss(limit);
     if(uScene==4) return hit; // Empty-environment control.
     groundHit(o,d,-1.35,hit);

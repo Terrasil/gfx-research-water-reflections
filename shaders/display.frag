@@ -16,6 +16,13 @@ void main() {
         float facing=clamp(abs(primary.y),0.0,1.0);
         float fresnel=.045+.955*pow(1.0-facing,5.0);
         c=uScene==3?.89*reflected:mix(vec3(.053,.18,.19),reflected,.27+.73*fresnel);
+#ifdef FIGURE_SCENES
+        if(uScene>=5){
+            vec3 deep=uScene==6?vec3(.012,.061,.118):vec3(.008,.20,.235);
+            float k=.49+.46*pow(1.-facing,3.);
+            c=mix(deep,reflected*vec3(.94,1.,1.),k);
+        }
+#endif
         if(uDisplay==1) c=reflected;
         if(uDisplay==2) c=vec3(diag.w/4.0,diag.z/(uBudget+5.0),.045);
     } else if(uDisplay!=0) c=vec3(.025);

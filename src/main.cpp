@@ -9,6 +9,7 @@ namespace {
 int usage(std::ostream& out,int code) {
     out << "Usage: " << study::id << " [--capture DIRECTORY]\n"
         << "       " << study::id << " --publication-{smoke,quick,suite} [--publication-output=DIRECTORY] [--publication-resume]\n"
+        << "       " << study::id << " --gallery [--width 1920] [--view all] [--out DIR]\n"
         << "       " << study::id << " --study {plan,run,analyze} [arguments]\n";
     return code;
 }
@@ -17,6 +18,8 @@ int dispatch(const std::vector<fs::path>& args) {
     std::vector<fs::path> viewer{fs::path(STUDY_VIEWER_PATH)};
     if(args.empty()) return publication::runScript("viewer.py",viewer);
     if(args.size()==1 && args[0]=="--help") return usage(std::cout,0);
+    if(args[0]=="--gallery")
+        return publication::runScript("gallery.py",{args.begin()+1,args.end()});
     if(args[0]=="--study")
         return publication::runScript("study.py",{args.begin()+1,args.end()});
     if(args.size()==2 && args[0]=="--capture" && !args[1].empty()) {
