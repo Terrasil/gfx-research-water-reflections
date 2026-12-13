@@ -1,31 +1,33 @@
 # gfx-research-water-reflections
 
-## High-resolution export
-
-Build the desktop target first. The PowerShell script exports native 3840 × 2160 frames by default. Supply -Width 1600 for a 1600 × 900 run or -Width 1920 for Full HD. Use -Exe to specify the built executable if needed. The GUI and numerical publication suite retain their own resolution controls. The source bundle also includes a cross-platform launcher in the parent directory.
-
-
 [![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C.svg)](https://en.cppreference.com/w/cpp/20)
 [![OpenGL 4.6](https://img.shields.io/badge/OpenGL-4.6-5586A4.svg)](https://www.opengl.org/)
 [![CMake](https://img.shields.io/badge/CMake-3.25%2B-064F8C.svg)](https://cmake.org/)
 
-A screen-space reflection experiment for water and a tilted reflector, with geometry-based first-hit classification.
+A screen-space water renderer for comparing guarded Newton refinement and projective bisection. A geometry-based first-hit reference separates missed intersections from incorrect ones.
 
-[Method](#method) · [Build](#build) · [Controls](#controls) · [Experiments](#experiments) · [References](#references)
+[Scenes](#scenes) · [Method](#method) · [Build](#build) · [Controls](#controls) · [Experiments](#experiments) · [References](#references)
 
-![Sail Cove with guarded Newton water reflections](docs/sail-cove-oblique.jpg)
+| Sail Cove | Beacon Bay |
+|:---:|:---:|
+| [![Striped sails and a wooden jetty reflected in a blue cove.](docs/sail-cove-oblique.webp)](docs/sail-cove-oblique.webp) | [![A sailboat and a lighthouse reflected in the bay at sunset.](docs/beacon-bay-oblique.webp)](docs/beacon-bay-oblique.webp) |
+| Follow the mast and sail edges across the ripples. | Inspect the reflection of the striped lighthouse. |
 
-## Illustrated scenes
+Select either render to open the full 3840 × 2160 image.
+
+## Scenes
 
 In **Scene** select *Gallery / Sails at noon* or *Gallery / Evening beacon*. Use **Restore figure preset** to reset the settings. **Camera preset** selects one of three views. **F9** saves the current frame without controls.
 
-The script uses the project's Python environment and generates shaded and reflection-only images for the geometry reference, projective bisection and guarded Newton. Use python tests/harbour_accuracy.py results/harbour_accuracy.csv to score three methods at 12 and 48 steps in all six views. The output path must be new. For the image export the ray budget is 48 for the two approximate methods. The water parameter is 0.14. For calm water add `--flat` to the executable command. Boats, piers and shoreline objects use the same intersections for scene rendering and the reference. Sky and distant ridges are environment shading. See `frames.json` for the settings. The regular study plans exclude the harbours. The optional `python tests/gallery_gl_test.py` checks both harbours and regression cases on an OpenGL context.
+The gallery script uses the project's Python environment and generates shaded and reflection-only images for the geometry reference, projective bisection and guarded Newton. Use `python tests/harbour_accuracy.py results/harbour_accuracy.csv` to score three methods at 12 and 48 steps in all six views. The output path must be new. For the image export the ray budget is 48 for the two approximate methods. The water parameter is 0.14. For calm water add `--flat` to the executable command. Boats, piers and shoreline objects use the same intersections for scene rendering and the reference. Sky and distant ridges are environment shading. See `frames.json` for the settings. The regular study plans exclude the harbours. The optional `python tests/gallery_gl_test.py` checks both harbours and regression cases on an OpenGL context.
 
-After building the desktop target, run either command from the project root in PowerShell. Use `-Exe` with the script to specify a custom build path. Each export creates a new directory of PNGs without UI or benchmark timings.
+### Export
+
+Run the script in PowerShell for all cameras. The second command reproduces the two oblique views above. The script defaults to 3840 × 2160. Use `-Width 1920` for a quick check or `-Exe` to select another executable.
 
 ```powershell
 .\export_gallery.ps1
-.\cmake-build-release\gfx-research-water-reflections.exe --gallery --width 3840 --view all --out results/gallery
+.\out\build\gfx-research-water-reflections.exe --gallery --width 3840 --view oblique --budget 48 --out results/gallery
 ```
 
 ## Method
@@ -45,15 +47,17 @@ Refinement admits proposals inside the current interval, with midpoint fallback.
 
 ## Build
 
-Requirements are CMake 3.25+, a C++20 compiler, Ninja, Python 3.10+ with `venv`, and desktop OpenGL 4.6 Core. Use 64-bit Python with an x64 build. CMake installs the study dependencies from `requirements.txt` in the build directory.
+Use CMake 3.25 or newer, a C++20 compiler, Ninja, Python 3.10 or newer and a desktop OpenGL 4.6 driver. CMake detects a sibling `gfx-research-base` checkout and downloads missing dependencies into its `thirdparty` directory. Use Python and C++ toolchains of the same architecture. The build prepares a virtual environment from `requirements.txt`.
 
 ```powershell
+python -m pip install jinja2
 cmake -S . -B out/build -G Ninja -DCMAKE_BUILD_TYPE=Release
 cmake --build out/build --parallel
 ctest --test-dir out/build --output-on-failure
+.\out\build\gfx-research-water-reflections.exe
 ```
 
-Use `-DGFX_RESEARCH_BASE_LOCAL_PATH=../gfx-research-base` for a local checkout of v0.3. The headless Python runner requires desktop OpenGL 4.3. On Linux, omit `.exe` and use EGL for headless runs.
+Run these commands from the repository root. For a different Base location, pass `-DGFX_RESEARCH_BASE_LOCAL_PATH=path/to/gfx-research-base` at configuration time. On Linux, launch `./out/build/gfx-research-water-reflections`.
 
 ## Controls
 
