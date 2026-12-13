@@ -1,5 +1,10 @@
 # gfx-research-water-reflections
 
+## High-resolution export
+
+Build the desktop target first. The PowerShell script exports native 3840 × 2160 frames by default. Supply -Width 1600 for a 1600 × 900 run or -Width 1920 for Full HD. Use -Exe to specify the built executable if needed. The GUI and numerical publication suite retain their own resolution controls. The source bundle also includes a cross-platform launcher in the parent directory.
+
+
 [![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C.svg)](https://en.cppreference.com/w/cpp/20)
 [![OpenGL 4.6](https://img.shields.io/badge/OpenGL-4.6-5586A4.svg)](https://www.opengl.org/)
 [![CMake](https://img.shields.io/badge/CMake-3.25%2B-064F8C.svg)](https://cmake.org/)
@@ -14,13 +19,13 @@ A screen-space reflection experiment for water and a tilted reflector, with geom
 
 In **Scene** select *Gallery / Sails at noon* or *Gallery / Evening beacon*. Use **Restore figure preset** to reset the settings. **Camera preset** selects one of three views. **F9** saves the current frame without controls.
 
-The script uses the project's Python environment and generates shaded and reflection-only images for the geometry reference, projective bisection and guarded Newton. The ray budget is 48 for the two approximate methods. The water parameter is 0.14. For calm water add `--flat` to the executable command. Boats, piers and shoreline objects use the same intersections for scene rendering and the reference. Sky and distant ridges are environment shading. See `frames.json` for the settings. The regular study plans exclude the harbours. The optional `python tests/gallery_gl_test.py` checks both harbours and regression cases on an OpenGL context.
+The script uses the project's Python environment and generates shaded and reflection-only images for the geometry reference, projective bisection and guarded Newton. Use python tests/harbour_accuracy.py results/harbour_accuracy.csv to score three methods at 12 and 48 steps in all six views. The output path must be new. For the image export the ray budget is 48 for the two approximate methods. The water parameter is 0.14. For calm water add `--flat` to the executable command. Boats, piers and shoreline objects use the same intersections for scene rendering and the reference. Sky and distant ridges are environment shading. See `frames.json` for the settings. The regular study plans exclude the harbours. The optional `python tests/gallery_gl_test.py` checks both harbours and regression cases on an OpenGL context.
 
-After building the desktop target, run either command from the project root in PowerShell. Use `-Exe` with the script to specify a custom build path. Each export creates a new directory of 1600 × 900 PNGs without UI or benchmark timings.
+After building the desktop target, run either command from the project root in PowerShell. Use `-Exe` with the script to specify a custom build path. Each export creates a new directory of PNGs without UI or benchmark timings.
 
 ```powershell
 .\export_gallery.ps1
-.\cmake-build-release\gfx-research-water-reflections.exe --gallery --width 1600 --view all --out results/gallery
+.\cmake-build-release\gfx-research-water-reflections.exe --gallery --width 3840 --view all --out results/gallery
 ```
 
 ## Method
