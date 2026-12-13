@@ -4,12 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="BackendCodeEditorMiscSettings">
-    <option name="/Default/Environment/Hierarchy/GeneratedFilesCacheKey/Timestamp/@EntryValue" value="144" type="long" />
     <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
   </component>
-  <component name="CMakePresetLoader">{
-  &quot;useNewFormat&quot;: true
-}</component>
+  <component name="CMakePresetLoader"><![CDATA[{
+  "useNewFormat": true
+}]]></component>
   <component name="CMakeProjectFlavorService">
     <option name="flavorId" value="CMakePlainProjectFlavor" />
   </component>
@@ -19,51 +18,90 @@
   <component name="CMakeRunConfigurationManager">
     <generated>
       <config projectName="gfx-research-water-reflections" targetName="ExperimentalStart" folderName="CTestDashboardTargets" />
-      <config projectName="gfx-research-water-reflections" targetName="gfx_research_imgui" />
-      <config projectName="gfx-research-water-reflections" targetName="ContinuousCoverage" folderName="CTestDashboardTargets" />
-      <config projectName="gfx-research-water-reflections" targetName="NightlyStart" folderName="CTestDashboardTargets" />
-      <config projectName="gfx-research-water-reflections" targetName="gfx-research-base" />
-      <config projectName="gfx-research-water-reflections" targetName="ExperimentalSubmit" folderName="CTestDashboardTargets" />
-      <config projectName="gfx-research-water-reflections" targetName="NightlyCoverage" folderName="CTestDashboardTargets" />
-      <config projectName="gfx-research-water-reflections" targetName="ContinuousStart" folderName="CTestDashboardTargets" />
-      <config projectName="gfx-research-water-reflections" targetName="NightlyUpdate" folderName="CTestDashboardTargets" />
-      <config projectName="gfx-research-water-reflections" targetName="NightlySubmit" folderName="CTestDashboardTargets" />
-      <config projectName="gfx-research-water-reflections" targetName="gfx_research_glad" />
-      <config projectName="gfx-research-water-reflections" targetName="ExperimentalUpdate" folderName="CTestDashboardTargets" />
-      <config projectName="gfx-research-water-reflections" targetName="NightlyMemoryCheck" folderName="CTestDashboardTargets" />
-      <config projectName="gfx-research-water-reflections" targetName="glfw" folderName="GLFW3" />
-      <config projectName="gfx-research-water-reflections" targetName="ContinuousUpdate" folderName="CTestDashboardTargets" />
-      <config projectName="gfx-research-water-reflections" targetName="ExperimentalMemCheck" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="study_viewer" />
       <config projectName="gfx-research-water-reflections" targetName="Experimental" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="NightlyMemCheck" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="ContinuousTest" folderName="CTestDashboardTargets" />
+      <config projectName="gfx-research-water-reflections" targetName="gfx_research_imgui" />
+      <config projectName="gfx-research-water-reflections" targetName="ContinuousCoverage" folderName="CTestDashboardTargets" />
+      <config projectName="gfx-research-water-reflections" targetName="NightlyStart" folderName="CTestDashboardTargets" />
+      <config projectName="gfx-research-water-reflections" targetName="gfx-research-base" />
       <config projectName="gfx-research-water-reflections" targetName="Continuous" folderName="CTestDashboardTargets" />
+      <config projectName="gfx-research-water-reflections" targetName="ExperimentalSubmit" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="ContinuousMemCheck" folderName="CTestDashboardTargets" />
+      <config projectName="gfx-research-water-reflections" targetName="NightlyCoverage" folderName="CTestDashboardTargets" />
+      <config projectName="gfx-research-water-reflections" targetName="ContinuousStart" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="NightlyConfigure" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="ContinuousBuild" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="Nightly" folderName="CTestDashboardTargets" />
+      <config projectName="gfx-research-water-reflections" targetName="NightlyUpdate" folderName="CTestDashboardTargets" />
+      <config projectName="gfx-research-water-reflections" targetName="NightlySubmit" folderName="CTestDashboardTargets" />
+      <config projectName="gfx-research-water-reflections" targetName="gfx_research_glad" />
       <config projectName="gfx-research-water-reflections" targetName="gfx-research-water-reflections" />
+      <config projectName="gfx-research-water-reflections" targetName="ExperimentalUpdate" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="NightlyBuild" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="NightlyTest" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="update_mappings" folderName="GLFW3" />
       <config projectName="gfx-research-water-reflections" targetName="ExperimentalCoverage" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="ExperimentalTest" folderName="CTestDashboardTargets" />
+      <config projectName="gfx-research-water-reflections" targetName="NightlyMemoryCheck" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="ExperimentalConfigure" folderName="CTestDashboardTargets" />
+      <config projectName="gfx-research-water-reflections" targetName="glfw" folderName="GLFW3" />
+      <config projectName="gfx-research-water-reflections" targetName="ContinuousUpdate" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="ContinuousConfigure" folderName="CTestDashboardTargets" />
+      <config projectName="gfx-research-water-reflections" targetName="ExperimentalMemCheck" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="ExperimentalBuild" folderName="CTestDashboardTargets" />
       <config projectName="gfx-research-water-reflections" targetName="ContinuousSubmit" folderName="CTestDashboardTargets" />
     </generated>
   </component>
   <component name="CMakeSettings">
     <configurations>
-      <configuration PROFILE_NAME="Debug" ENABLED="false" CONFIG_NAME="Debug" />
       <configuration PROFILE_NAME="Release" ENABLED="true" CONFIG_NAME="Release" />
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d8664e6f-494e-4d43-ad22-10629212a06a" name="Changes" comment="Add stylized scene comparison">
+    <list default="true" id="b10f7bef-b230-458e-acba-4df86b95cfa3" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/ctestState.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cmake/PublicationPython.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/cmake/PublicationPython.cmake" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/pilot/measure.py" beforeDir="false" afterPath="$PROJECT_DIR$/docs/pilot/measure.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/pilot/views.csv" beforeDir="false" afterPath="$PROJECT_DIR$/docs/pilot/views.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shaders/camera.glsl" beforeDir="false" afterPath="$PROJECT_DIR$/shaders/camera.glsl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shaders/display.frag" beforeDir="false" afterPath="$PROJECT_DIR$/shaders/display.frag" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shaders/effect.frag" beforeDir="false" afterPath="$PROJECT_DIR$/shaders/effect.frag" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shaders/fullscreen.vert" beforeDir="false" afterPath="$PROJECT_DIR$/shaders/fullscreen.vert" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shaders/gbuffer.glsl" beforeDir="false" afterPath="$PROJECT_DIR$/shaders/gbuffer.glsl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shaders/geometry.glsl" beforeDir="false" afterPath="$PROJECT_DIR$/shaders/geometry.glsl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shaders/harbour.glsl" beforeDir="false" afterPath="$PROJECT_DIR$/shaders/harbour.glsl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shaders/harbour_light.glsl" beforeDir="false" afterPath="$PROJECT_DIR$/shaders/harbour_light.glsl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shaders/objects.glsl" beforeDir="false" afterPath="$PROJECT_DIR$/shaders/objects.glsl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shaders/receiver.glsl" beforeDir="false" afterPath="$PROJECT_DIR$/shaders/receiver.glsl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shaders/reference.frag" beforeDir="false" afterPath="$PROJECT_DIR$/shaders/reference.frag" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shaders/scene.frag" beforeDir="false" afterPath="$PROJECT_DIR$/shaders/scene.frag" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shaders/views.glsl" beforeDir="false" afterPath="$PROJECT_DIR$/shaders/views.glsl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/catalog.hpp.in" beforeDir="false" afterPath="$PROJECT_DIR$/src/catalog.hpp.in" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/publication.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/publication.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/publication.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/publication.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/viewer.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/viewer.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/viewer_api.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/viewer_api.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/study.json" beforeDir="false" afterPath="$PROJECT_DIR$/study.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/gallery_gl_test.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/gallery_gl_test.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/harbour_accuracy.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/harbour_accuracy.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_reference.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_reference.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_variant_contract.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_variant_contract.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/gallery.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/gallery.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/matched.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/matched.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/metrics.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/metrics.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/protocol.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/protocol.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/renderer.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/renderer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/report.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/report.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/study.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/study.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/viewer.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/viewer.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,20 +118,20 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory">{
-  &quot;lastFilter&quot;: {
-    &quot;state&quot;: &quot;OPEN&quot;,
-    &quot;assignee&quot;: &quot;Terrasil&quot;
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Terrasil"
   }
-}</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Terrasil/gfx-research-water-reflections.git&quot;,
-    &quot;accountId&quot;: &quot;5e813832-3757-4f6d-8b39-bb6a404c45c7&quot;
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Terrasil/gfx-research-water-reflections.git",
+    "accountId": "5e813832-3757-4f6d-8b39-bb6a404c45c7"
   }
-}</component>
+}]]></component>
   <component name="MacroExpansionManager">
-    <option name="directoryName" value="o1tOVVgZ" />
+    <option name="directoryName" value="PihplwKM" />
   </component>
   <component name="ProjectApplicationVersion">
     <option name="ide" value="CLion" />
@@ -101,18 +139,17 @@
     <option name="minorVersion" value="2" />
     <option name="productBranch" value="Classic" />
   </component>
-  <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 1,
-  &quot;fromUser&quot;: false
-}</component>
-  <component name="ProjectId" id="3MZaDDPa6GhpLyXP6Ncg7hkDhjZ" />
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="3NQaFYmwnXURH3b1a8tU7f5EU2S" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "CMake Application.gfx-research-water-reflections.executor": "Run",
     "CidrDebugProfileConversion": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.RadMigrateCodeStyle": "true",
@@ -122,18 +159,11 @@
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "RunOnceActivity.west.config.association.type.startup.service": "true",
-    "SONARLINT_PRECOMMIT_ANALYSIS": "true",
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "ctest.advertisement.all.test.configuration.is.created": "true",
     "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "E:/gfx-research-water-reflections",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "org.rust.first.attach.projects": "true"
   }
@@ -319,7 +349,7 @@
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
       </method>
     </configuration>
-    <configuration name="All CTest" type="CTestRunConfiguration" factoryName="CTestRun" PROGRAM_PARAMS="--extra-verbose" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" WORKING_DIR="file://$CMakeCurrentLocalGenerationDir$" PASS_PARENT_ENVS_2="true" CONFIG_NAME="Release" RUN_PATH="$CTestCurrentExecutableName$" EXPLICIT_BUILD_TARGET_NAME="all" TEST_MODE="SUITE_TEST">
+    <configuration name="All CTest" type="CTestRunConfiguration" factoryName="CTestRun" PROGRAM_PARAMS="--extra-verbose" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" WORKING_DIR="file://$CMakeCurrentLocalGenerationDir$" PASS_PARENT_ENVS_2="true" RUN_PATH="$CTestCurrentExecutableName$" EXPLICIT_BUILD_TARGET_NAME="all" TEST_MODE="SUITE_TEST">
       <method v="2">
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
         <option name="BeforeTestRunTask" enabled="true" />
@@ -359,56 +389,23 @@
       <item itemvalue="CMake Application.gfx-research-water-reflections" />
       <item itemvalue="CMake Application.study_viewer" />
       <item itemvalue="CMake Application.gfx-research-base" />
-      <item itemvalue="CMake Application.gfx_research_glad" />
       <item itemvalue="CMake Application.gfx_research_imgui" />
+      <item itemvalue="CMake Application.gfx_research_glad" />
       <item itemvalue="CTest Application.All CTest" />
     </list>
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="d8664e6f-494e-4d43-ad22-10629212a06a" name="Changes" comment="" />
-      <created>1795560423870</created>
+      <changelist id="b10f7bef-b230-458e-acba-4df86b95cfa3" name="Changes" comment="" />
+      <created>1797181642878</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1795560423870</updated>
-      <workItem from="1795560424888" duration="1105000" />
-      <workItem from="1797070623991" duration="1981000" />
-      <workItem from="1797072802465" duration="128000" />
-      <workItem from="1797072935314" duration="4306000" />
+      <updated>1797181642878</updated>
+      <workItem from="1797181644909" duration="22000" />
     </task>
-    <task id="LOCAL-00001" summary="Add stylized scene comparison">
-      <option name="closed" value="true" />
-      <created>1797078841692</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1797078841692</updated>
-    </task>
-    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
-  </component>
-  <component name="VCPKGProject">
-    <isAutomaticCheckingOnLaunch value="false" />
-    <isAutomaticFoundErrors value="true" />
-    <isAutomaticReloadCMake value="true" />
-    <isAutomaticBootstrapAfterUpdate value="false" />
-  </component>
-  <component name="Vcs.Log.Tabs.Properties">
-    <option name="TAB_STATES">
-      <map>
-        <entry key="MAIN">
-          <value>
-            <State />
-          </value>
-        </entry>
-      </map>
-    </option>
-  </component>
-  <component name="VcsManagerConfiguration">
-    <MESSAGE value="Add stylized scene comparison" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add stylized scene comparison" />
   </component>
 </project>

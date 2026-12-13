@@ -13,7 +13,7 @@ A screen-space reflection experiment for water and a tilted reflector, with geom
 
 [Method](#method) · [Build](#build) · [Controls](#controls) · [Experiments](#experiments) · [References](#references)
 
-![Water reflection benchmark preview](docs/preview.png)
+![Sail Cove with guarded Newton water reflections](docs/sail-cove-oblique.jpg)
 
 ## Illustrated scenes
 
